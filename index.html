@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>SUB POKKE Archives</title>
+  <meta name="description" content="映画監督・俳優へのインタビュー記事アーカイブ / SUB POKKE（サブポッケ）Archives">
   <link href="https://fonts.googleapis.com/css2?family=Courier+Prime&family=Zen+Kaku+Gothic+New:wght@300;400;500;700&family=Noto+Serif+JP:wght@300;400;600&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -171,6 +172,9 @@
 }
     .card:hover { border-color: var(--ink-light); }
 
+    /* MOREを押すまで隠すカード（HTMLには書いてあるので検索エンジンは読める） */
+    .card-hidden { display: none; }
+
     .card-thumb {
   width: 100%;
   aspect-ratio: 16 / 9;
@@ -312,7 +316,6 @@
       <a href="index.html" class="site-logo"><img src="images/logo.jpg" alt="SUB POKKE"></a><span class="site-archives">Archives</span>
     </div>
   </div>
-</footer>
 
 <button class="hamburger-btn" id="hamburger-btn" aria-label="メニュー">
   <span></span><span></span><span></span>
@@ -344,7 +347,251 @@
 </header>
 <div class="main-wrap">
   <p class="section-label">Articles</p>
-  <div class="card-grid" id="card-grid"></div>
+  <div class="card-grid" id="card-grid">
+
+    <a href="article001.html" class="card">
+      <div class="card-thumb">
+        <img src="images/article001-thumb.jpg" alt="石橋静河 × 三宅唱 監督" loading="lazy">
+        <span class="card-category">INTERVIEW</span>
+      </div>
+      <div class="card-body">
+        <p class="card-work-title">『きみの鳥はうたえる』</p>
+        <p class="card-title">石橋静河 × 三宅唱 <span style="font-size:0.7em;">監督</span></p>
+        <p class="card-date">2018.08.31</p>
+      </div>
+    </a>
+
+    <a href="article011.html" class="card">
+      <div class="card-thumb">
+        <img src="images/article011-thumb.jpg" alt="大倉孝二 × 松居大悟 監督" loading="lazy">
+        <span class="card-category">INTERVIEW</span>
+      </div>
+      <div class="card-body">
+        <p class="card-work-title">『君が君で君だ』</p>
+        <p class="card-title">大倉孝二 × 松居大悟 <span style="font-size:0.7em;">監督</span></p>
+        <p class="card-date">2018.07.06</p>
+      </div>
+    </a>
+
+    <a href="article010.html" class="card">
+      <div class="card-thumb">
+        <img src="images/article010-thumb.jpg" alt="朝倉あき × 中川龍太郎 監督" loading="lazy">
+        <span class="card-category">INTERVIEW</span>
+      </div>
+      <div class="card-body">
+        <p class="card-work-title">『四月の永い夢』</p>
+        <p class="card-title">朝倉あき × 中川龍太郎 <span style="font-size:0.7em;">監督</span></p>
+        <p class="card-date">2018.05.09</p>
+      </div>
+    </a>
+
+    <a href="article003.html" class="card">
+      <div class="card-thumb">
+        <img src="images/article003-thumb.jpg" alt="臼田あさ美 × 太賀 × 冨永昌敬 監督" loading="lazy">
+        <span class="card-category">INTERVIEW</span>
+      </div>
+      <div class="card-body">
+        <p class="card-work-title">『南瓜とマヨネーズ』</p>
+        <p class="card-title">臼田あさ美 × 太賀 × 冨永昌敬 <span style="font-size:0.7em;">監督</span></p>
+        <p class="card-date">2017.11.01</p>
+      </div>
+    </a>
+
+    <a href="article009.html" class="card">
+      <div class="card-thumb">
+        <img src="images/article009-thumb.jpg" alt="初音映莉子 × 高良健吾" loading="lazy">
+        <span class="card-category">INTERVIEW</span>
+      </div>
+      <div class="card-body">
+        <p class="card-work-title">『月と雷』</p>
+        <p class="card-title">初音映莉子 × 高良健吾</p>
+        <p class="card-date">2017.10.06</p>
+      </div>
+    </a>
+
+    <a href="article002.html" class="card">
+      <div class="card-thumb">
+        <img src="images/article002-thumb.jpg" alt="石橋静河 × 石井裕也 監督" loading="lazy">
+        <span class="card-category">INTERVIEW</span>
+      </div>
+      <div class="card-body">
+        <p class="card-work-title">『映画 夜空はいつでも最高密度の青色だ』</p>
+        <p class="card-title">石橋静河 × 石井裕也 <span style="font-size:0.7em;">監督</span></p>
+        <p class="card-date">2017.05.05</p>
+      </div>
+    </a>
+
+    <a href="article000.html" class="card">
+      <div class="card-thumb">
+        <img src="images/article000-thumb.jpg" alt="カネコアヤノ × マヒトゥ・ザ・ピーポー × 今泉力哉 監督" loading="lazy">
+        <span class="card-category">INTERVIEW</span>
+      </div>
+      <div class="card-body">
+        <p class="card-work-title">『退屈な日々にさようならを』</p>
+        <p class="card-title">カネコアヤノ × マヒトゥ・ザ・ピーポー× 今泉力哉 <span style="font-size:0.7em;">監督</span></p>
+        <p class="card-date">2017.02.24</p>
+      </div>
+    </a>
+
+    <a href="article007.html" class="card">
+      <div class="card-thumb">
+        <img src="images/article007-thumb.jpg" alt="青木崇高 × 半野喜弘 監督" loading="lazy">
+        <span class="card-category">INTERVIEW</span>
+      </div>
+      <div class="card-body">
+        <p class="card-work-title">『雨にゆれる女』</p>
+        <p class="card-title">青木崇高 × 半野喜弘 <span style="font-size:0.7em;">監督</span></p>
+        <p class="card-date">2016.10.21</p>
+      </div>
+    </a>
+
+    <a href="article006.html" class="card">
+      <div class="card-thumb">
+        <img src="images/article006-thumb.jpg" alt="松田龍平 × 山下敦弘 監督" loading="lazy">
+        <span class="card-category">INTERVIEW</span>
+      </div>
+      <div class="card-body">
+        <p class="card-work-title">『ぼくのおじさん』</p>
+        <p class="card-title">松田龍平 × 山下敦弘 <span style="font-size:0.7em;">監督</span></p>
+        <p class="card-date">2016.10.21</p>
+      </div>
+    </a>
+
+    <a href="article005.html" class="card">
+      <div class="card-thumb">
+        <img src="images/article005-thumb.jpg" alt="杉咲花 × 中野量太 監督" loading="lazy">
+        <span class="card-category">INTERVIEW</span>
+      </div>
+      <div class="card-body">
+        <p class="card-work-title">『湯を沸かすほどの熱い愛』</p>
+        <p class="card-title">杉咲花 × 中野量太 <span style="font-size:0.7em;">監督</span></p>
+        <p class="card-date">2016.10.21</p>
+      </div>
+    </a>
+
+    <!-- ここから11本目以降（MOREを押すまで非表示） -->
+
+    <a href="article012.html" class="card card-hidden">
+      <div class="card-thumb">
+        <img src="images/article012-thumb.jpg" alt="森岡龍 × 前野朋哉" loading="lazy">
+        <span class="card-category">INTERVIEW</span>
+      </div>
+      <div class="card-body">
+        <p class="card-work-title">『エミアビのはじまりとはじまり』</p>
+        <p class="card-title">森岡龍 × 前野朋哉</p>
+        <p class="card-date">2016.08.25</p>
+      </div>
+    </a>
+
+    <a href="article004.html" class="card card-hidden">
+      <div class="card-thumb">
+        <img src="images/article004-thumb.jpg" alt="門脇麦 × 岸善幸 監督" loading="lazy">
+        <span class="card-category">INTERVIEW</span>
+      </div>
+      <div class="card-body">
+        <p class="card-work-title">『二重生活』</p>
+        <p class="card-title">門脇麦 × 岸善幸 <span style="font-size:0.7em;">監督</span></p>
+        <p class="card-date">2016.06.13</p>
+      </div>
+    </a>
+
+    <a href="article013.html" class="card card-hidden">
+      <div class="card-thumb">
+        <img src="images/article013-thumb.jpg" alt="成海璃子 × 遠藤新菜" loading="lazy">
+        <span class="card-category">INTERVIEW</span>
+      </div>
+      <div class="card-body">
+        <p class="card-work-title">『無伴奏』</p>
+        <p class="card-title">成海璃子 × 遠藤新菜</p>
+        <p class="card-date">2016.03.25</p>
+      </div>
+    </a>
+
+    <a href="article014.html" class="card card-hidden">
+      <div class="card-thumb">
+        <img src="images/article014-thumb.jpg" alt="岸井ゆきの × 安藤輪子" loading="lazy">
+        <span class="card-category">INTERVIEW</span>
+      </div>
+      <div class="card-body">
+        <p class="card-work-title">『友だちのパパが好き』</p>
+        <p class="card-title">岸井ゆきの × 安藤輪子</p>
+        <p class="card-date">2015.12.19</p>
+      </div>
+    </a>
+
+    <a href="article015.html" class="card card-hidden">
+      <div class="card-thumb">
+        <img src="images/article015-thumb.jpg" alt="山田真歩 × 渋川清彦" loading="lazy">
+        <span class="card-category">INTERVIEW</span>
+      </div>
+      <div class="card-body">
+        <p class="card-work-title">『アレノ』</p>
+        <p class="card-title">山田真歩 × 渋川清彦</p>
+        <p class="card-date">2015.11.13</p>
+      </div>
+    </a>
+
+    <a href="article016.html" class="card card-hidden">
+      <div class="card-thumb">
+        <img src="images/article016-thumb.jpg" alt="木乃江祐希 × 渡辺大知 監督" loading="lazy">
+        <span class="card-category">INTERVIEW</span>
+      </div>
+      <div class="card-body">
+        <p class="card-work-title">『モーターズ』</p>
+        <p class="card-title">木乃江祐希 × 渡辺大知 <span style="font-size:0.7em;">監督</span></p>
+        <p class="card-date">2015.11.13</p>
+      </div>
+    </a>
+
+    <a href="article017.html" class="card card-hidden">
+      <div class="card-thumb">
+        <img src="images/article017-thumb.jpg" alt="中村ゆり × 斉藤陽一郎 × 桐生コウジ" loading="lazy">
+        <span class="card-category">INTERVIEW</span>
+      </div>
+      <div class="card-body">
+        <p class="card-work-title">『ディアーディアー』</p>
+        <p class="card-title">中村ゆり × 斉藤陽一郎 × 桐生コウジ</p>
+        <p class="card-date">2015.10.15</p>
+      </div>
+    </a>
+
+    <a href="article008.html" class="card card-hidden">
+      <div class="card-thumb">
+        <img src="images/article008-thumb.jpg" alt="菊池亜希子" loading="lazy">
+        <span class="card-category">INTERVIEW</span>
+      </div>
+      <div class="card-body">
+        <p class="card-work-title">『海のふた』</p>
+        <p class="card-title">菊池亜希子</p>
+        <p class="card-date">2015.07.19</p>
+      </div>
+    </a>
+
+    <a href="article024.html" class="card card-hidden">
+      <div class="card-thumb">
+        <img src="images/article024-thumb.jpg" alt="山田由梨" loading="lazy">
+        <span class="card-category">INTERVIEW</span>
+      </div>
+      <div class="card-body">
+        <p class="card-work-title">贅沢貧乏</p>
+        <p class="card-title">山田由梨</p>
+        <p class="card-date">2015.05.01</p>
+      </div>
+    </a>
+
+    <a href="article028.html" class="card card-hidden">
+      <div class="card-thumb">
+        <img src="images/article028-thumb.jpg" alt="根本宗子 × 梨木智香 × 大竹沙絵子 × あやか" loading="lazy">
+        <span class="card-category">INTERVIEW</span>
+      </div>
+      <div class="card-body">
+        <p class="card-work-title">月刊「根本宗子」</p>
+        <p class="card-title">根本宗子 × 梨木智香 × 大竹沙絵子 × あやか</p>
+        <p class="card-date">2014.12.19</p>
+      </div>
+    </a>
+
+  </div>
   <div class="more-wrap">
     <button class="more-btn" id="more-btn">MORE</button>
   </div>
@@ -357,67 +604,17 @@
   <div class="footer-bar">
     <p class="footer-copy">© SUB POKKE. All rights reserved.</p>
   </div>
-
+</footer>
 
 <script>
-  const articles = [
-  { file: "article001.html", hero: "images/article001-thumb.jpg", work: "『きみの鳥はうたえる』", title: "石橋静河 × 三宅唱 <span style=\"font-size:0.7em;\">監督</span>", date: "2018.08.31" },
-  { file: "article011.html", hero: "images/article011-thumb.jpg", work: "『君が君で君だ』", title: "大倉孝二 × 松居大悟 <span style=\"font-size:0.7em;\">監督</span>", date: "2018.07.06" },
-  { file: "article010.html", hero: "images/article010-thumb.jpg", work: "『四月の永い夢』", title: "朝倉あき × 中川龍太郎 <span style=\"font-size:0.7em;\">監督</span>", date: "2018.05.09" },
-  { file: "article003.html", hero: "images/article003-thumb.jpg", work: "『南瓜とマヨネーズ』", title: "臼田あさ美 × 太賀 × 冨永昌敬 <span style=\"font-size:0.7em;\">監督</span>", date: "2017.11.01" },
-  { file: "article009.html", hero: "images/article009-thumb.jpg", work: "『月と雷』", title: "初音映莉子 × 高良健吾", date: "2017.10.06" },
-  { file: "article002.html", hero: "images/article002-thumb.jpg", work: "『映画 夜空はいつでも最高密度の青色だ』", title: "石橋静河 × 石井裕也 <span style=\"font-size:0.7em;\">監督</span>", date: "2017.05.05" },
-  { file: "article000.html", hero: "images/article000-thumb.jpg", work: "『退屈な日々にさようならを』", title: "カネコアヤノ × マヒトゥ・ザ・ピーポー× 今泉力哉 <span style=\"font-size:0.7em;\">監督</span>", date: "2017.02.24" },
-  { file: "article007.html", hero: "images/article007-thumb.jpg", work: "『雨にゆれる女』", title: "青木崇高 × 半野喜弘 <span style=\"font-size:0.7em;\">監督</span>", date: "2016.10.21" },
-  { file: "article006.html", hero: "images/article006-thumb.jpg", work: "『ぼくのおじさん』", title: "松田龍平 × 山下敦弘 <span style=\"font-size:0.7em;\">監督</span>", date: "2016.10.21" },
-  { file: "article005.html", hero: "images/article005-thumb.jpg", work: "『湯を沸かすほどの熱い愛』", title: "杉咲花 × 中野量太 <span style=\"font-size:0.7em;\">監督</span>", date: "2016.10.21" },
-  { file: "article012.html", hero: "images/article012-thumb.jpg", work: "『エミアビのはじまりとはじまり』", title: "森岡龍 × 前野朋哉", date: "2016.08.25" },
-  { file: "article004.html", hero: "images/article004-thumb.jpg", work: "『二重生活』", title: "門脇麦 × 岸善幸 <span style=\"font-size:0.7em;\">監督</span>", date: "2016.06.13" },
-  { file: "article013.html", hero: "images/article013-thumb.jpg", work: "『無伴奏』", title: "成海璃子 × 遠藤新菜", date: "2016.03.25" },
-  { file: "article014.html", hero: "images/article014-thumb.jpg", work: "『友だちのパパが好き』", title: "岸井ゆきの × 安藤輪子", date: "2015.12.19" },
-  { file: "article015.html", hero: "images/article015-thumb.jpg", work: "『アレノ』", title: "山田真歩 × 渋川清彦", date: "2015.11.13" },
-  { file: "article016.html", hero: "images/article016-thumb.jpg", work: "『モーターズ』", title: "木乃江祐希 × 渡辺大知 <span style=\"font-size:0.7em;\">監督</span>", date: "2015.11.13" },
-  { file: "article017.html", hero: "images/article017-thumb.jpg", work: "『ディアーディアー』", title: "中村ゆり × 斉藤陽一郎 × 桐生コウジ", date: "2015.10.15" },
-  { file: "article008.html", hero: "images/article008-thumb.jpg", work: "『海のふた』", title: "菊池亜希子", date: "2015.07.19" },
-  { file: "article024.html", hero: "images/article024-thumb.jpg", work: "贅沢貧乏", title: "山田由梨", date: "2015.05.01" },
-  { file: "article028.html", hero: "images/article028-thumb.jpg", work: "月刊「根本宗子」", title: "根本宗子 × 梨木智香 × 大竹沙絵子 × あやか", date: "2014.12.19" },
-];
-
-  const INITIAL = 10;
-  const grid = document.getElementById('card-grid');
+  // MORE：隠してあったカードを表示してボタンを消す
   const moreBtn = document.getElementById('more-btn');
-  let shown = 0;
+  moreBtn.addEventListener('click', () => {
+    document.querySelectorAll('.card-hidden').forEach(c => c.classList.remove('card-hidden'));
+    moreBtn.disabled = true;
+  });
 
-  function makeCard(a) {
-  const card = document.createElement('a');
-  card.href = a.file;
-  card.className = 'card';
-  card.innerHTML = `
-    <div class="card-thumb">
-      <img src="${a.hero}" alt="${a.title}" loading="lazy">
-      <span class="card-category">INTERVIEW</span>
-    </div>
-    <div class="card-body">
-      ${a.work ? `<p class="card-work-title">${a.work}</p>` : ''}
-      <p class="card-title">${a.title}</p>
-      <p class="card-date">${a.date}</p>
-    </div>
-  `;
-  return card;
-}
-
-  function renderBatch(count) {
-    const end = Math.min(shown + count, articles.length);
-    for (let i = shown; i < end; i++) {
-      grid.appendChild(makeCard(articles[i]));
-    }
-    shown = end;
-    if (shown >= articles.length) moreBtn.disabled = true;
-  }
-
-  renderBatch(INITIAL);
-  moreBtn.addEventListener('click', () => renderBatch(articles.length));
-
+  // ハンバーガーメニュー
   const btn = document.getElementById('hamburger-btn');
   const overlay = document.getElementById('hamburger-overlay');
   const closeBtn = document.getElementById('hamburger-close');
